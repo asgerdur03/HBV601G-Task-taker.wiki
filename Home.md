@@ -1,1 +1,2 @@
-Welcome to the HBV601G-Task-taker wiki!
+Task Manager App - Lokaverkefni í HBV601G
+
