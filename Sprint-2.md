@@ -7,3 +7,12 @@ Modified: Fixed issues of Create Task button
 
 ## Sesh 3 of Sprint 2 
 Issues talked about and consult with tutor leading to improvements of backend 
+
+
+
+
+
+
+
+
+**PO** of Sprint 2 : **Hemmi**
