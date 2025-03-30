@@ -8,7 +8,8 @@ Modified: Fixed issues of Create Task button
 ## Sesh 3 of Sprint 2 
 Issues talked about and consult with tutor leading to improvements of backend 
 
-##Sesh 4 of Sprint 2 
+## Sesh 4 of Sprint 2 
+
 api fixed from previous course to be used as backend for this project ( on branch "api"  in other Repo(HugboVerkefni1 : https://github.com/asgerdur03/HugboVerkefni1/tree/api)  
 
 
