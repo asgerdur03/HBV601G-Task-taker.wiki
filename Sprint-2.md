@@ -12,6 +12,10 @@ Issues talked about and consult with tutor leading to improvements of backend
 
 api fixed from previous course to be used as backend for this project ( on branch "api"  in other Repo(HugboVerkefni1 : https://github.com/asgerdur03/HugboVerkefni1/tree/api)  
 
+## Sesh 5 of Sprint 2 
+
+Dummy data added and some functionality based on that data
+
 
 
 
