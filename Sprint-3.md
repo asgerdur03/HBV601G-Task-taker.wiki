@@ -10,6 +10,7 @@ We have implemented local storage that locally stores categories for each user.
 
 P.O for this sprint is Ásgerður Júlía
 
-
+Here is the API link, iths on render, and the open route is /admin.
+We are using the free version, so the api takes some time to start up, when started the /admin route displays the login info needed for testing. 
+Final version of android code is on branch `final-product`
 https://hugbo-1-api.onrender.com/ 
-#########  Add more here, hafa link hér #######
